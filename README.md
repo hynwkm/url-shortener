@@ -224,7 +224,7 @@ terraform apply web.tfplan
 
 | 담당          | 역할   | 이름   | link                               |
 | ------------- | ------ | ------ | ------------------------------------ |
-| 프로젝트 총괄 | 팀장   | 박현태 | - hosiyori@gmail                        |
+| 프로젝트 총괄 | 팀장   | 박현태 | <hosiyori@gmail.com>                        |
 | Terraform     | 파트장 | 풍기훈 | -                                    |
 | Terraform     | 파트원 | 박승현 | -                                    |
 | Docker        | 파트장 | 김현우 | [@hynwkm](https://github.com/hynwkm) |
